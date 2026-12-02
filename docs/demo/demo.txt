@@ -1,0 +1,44 @@
+Video 149.0s | conf = 0.25 | bật sau 3 frame, tắt sau 5 frame
+Số lần gặp mỗi nhóm biển:
+  ⚠️ Biển cấm: 25
+  ⚠️ Biển nguy hiểm: 11
+  ℹ️ Biển hiệu lệnh: 46
+  ℹ️ Biển chỉ dẫn: 29
+  ℹ️ Biển phụ: 17
+Dòng thời gian cảnh báo:
+     0.1s  Biển cấm
+     1.9s  Biển cấm
+     6.8s  Biển cấm
+     7.6s  Biển cấm
+     7.6s  Biển nguy hiểm
+    14.8s  Biển nguy hiểm
+    15.2s  Biển cấm
+    15.9s  Biển cấm
+    16.0s  Biển nguy hiểm
+    17.0s  Biển nguy hiểm
+    44.2s  Biển nguy hiểm
+    47.0s  Biển cấm
+    47.5s  Biển cấm
+    50.6s  Biển nguy hiểm
+    54.6s  Biển cấm
+    62.3s  Biển cấm
+    62.6s  Biển cấm
+    62.8s  Biển nguy hiểm
+    67.8s  Biển cấm
+    67.8s  Biển nguy hiểm
+    78.1s  Biển cấm
+    81.9s  Biển cấm
+    82.2s  Biển cấm
+    92.0s  Biển cấm
+    97.2s  Biển cấm
+   102.1s  Biển cấm
+   102.3s  Biển nguy hiểm
+   103.3s  Biển cấm
+   105.2s  Biển cấm
+   106.8s  Biển cấm
+   109.0s  Biển cấm
+   109.9s  Biển cấm
+   111.0s  Biển cấm
+   111.5s  Biển cấm
+   112.5s  Biển nguy hiểm
+   115.7s  Biển nguy hiểm

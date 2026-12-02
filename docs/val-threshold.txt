@@ -1,0 +1,22 @@
+Chọn ngưỡng trên VAL (ds04, 1110 ảnh) - P/R chính xác tại ngưỡng, IoU>=0.5:
+I @conf=0.15: TP=189 FP=99 FN=66 P=0.656 R=0.741
+P @conf=0.15: TP=824 FP=146 FN=46 P=0.849 R=0.947
+R @conf=0.15: TP=431 FP=53 FN=31 P=0.890 R=0.933
+S @conf=0.15: TP=204 FP=45 FN=16 P=0.819 R=0.927
+W @conf=0.15: TP=576 FP=40 FN=11 P=0.935 R=0.981
+I @conf=0.25: TP=187 FP=80 FN=68 P=0.700 R=0.733
+P @conf=0.25: TP=815 FP=109 FN=55 P=0.882 R=0.937
+R @conf=0.25: TP=430 FP=43 FN=32 P=0.909 R=0.931
+S @conf=0.25: TP=198 FP=40 FN=22 P=0.832 R=0.900
+W @conf=0.25: TP=576 FP=33 FN=11 P=0.946 R=0.981
+I @conf=0.35: TP=184 FP=67 FN=71 P=0.733 R=0.722
+P @conf=0.35: TP=807 FP=87 FN=63 P=0.903 R=0.928
+R @conf=0.35: TP=426 FP=38 FN=36 P=0.918 R=0.922
+S @conf=0.35: TP=197 FP=39 FN=23 P=0.835 R=0.895
+W @conf=0.35: TP=574 FP=25 FN=13 P=0.958 R=0.978
+I @conf=0.5: TP=179 FP=58 FN=76 P=0.755 R=0.702
+P @conf=0.5: TP=790 FP=69 FN=80 P=0.920 R=0.908
+R @conf=0.5: TP=419 FP=33 FN=43 P=0.927 R=0.907
+S @conf=0.5: TP=194 FP=33 FN=26 P=0.855 R=0.882
+W @conf=0.5: TP=570 FP=16 FN=17 P=0.973 R=0.971
+=> Chốt CONF=0.25: recall P và W >= 0.93; so với 0.15 giảm 78 FP, chỉ thêm 9 FN ở P.

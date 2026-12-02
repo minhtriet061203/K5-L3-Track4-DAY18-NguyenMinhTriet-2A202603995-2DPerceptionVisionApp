@@ -1,0 +1,10 @@
+Kết quả test: mAP50 = 0.600
+mAP50-95 = 0.414
+Test: 781 ảnh từ nguồn ds00 + ds07 (không có trong train/val) | CONF = 0.25 | IoU match = 0.5
+mAP50 từng class: I=0.246, P=0.915, R=0.386, S=0.622, W=0.832
+P/R chính xác tại ngưỡng app dùng:
+I @conf=0.25: TP=59 FP=201 FN=109 P=0.227 R=0.351
+P @conf=0.25: TP=890 FP=92 FN=121 P=0.906 R=0.880
+R @conf=0.25: TP=60 FP=54 FN=261 P=0.526 R=0.187
+S @conf=0.25: TP=104 FP=108 FN=33 P=0.491 R=0.759
+W @conf=0.25: TP=156 FP=29 FN=45 P=0.843 R=0.776
